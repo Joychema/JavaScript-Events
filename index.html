@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events</title>
+    <style>
+  #modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+           background:rgba(0,0,0,0.5); justify-content:center; align-items:center; }
+  #modalContent { background:#fff; padding:20px; border-radius:8px; }
+</style>
+</head>
+<body>
+    <!-- Basic JavaScript Events Example -->
+     <h1> JavaScript Events Example</h1>
+     
+     <!-- Event listener  -->
+      <h3>Inline & Event Listeners</h3>
+    <button id="buttn">Click Me !</button>
+    <!-- inline event listener -->
+     <button onclick="alert ('Inline event triggered!')"> Inline Button</button>
+<hr>
+        <!-- Prevent default action example -->
+        <h3>Form Validation -- Prevents the default form submission</h3>
+     <form action="", id = "myForm">
+        <input type="text" placeholder="Type something here">
+        <input type="submit"  value="submit">
+        <!-- <button type="submit">Submit</button> -->
+     </form>
+<hr>
+
+        <h3>Modal Example</h3>
+
+     <!-- modal example  -->
+      <button id="openModal">Open Modal</button>
+        <div id="modal">
+            <div id="modalContent">
+            <p id="modalText"></p>
+            <button id="closeModal">Close</button>
+            </div>
+        </div>
+<hr>
+
+        <!-- Slider Control Example  -->
+        <h3>Slider Control</h3>
+        <input type="range" id="slider" min="0" max="100" value="50">
+        <p>Value: <span id="sliderValue">50</span></p>
+
+<hr> 
+        <!-- Toggle Visibility Example  -->
+        <h3>Toggle Visibility</h3>
+        <button id="toggleBtn">Toggle Text</button>
+        <p id="toggleText">This text can be toggled.</p>
+
+<hr> 
+         <!-- Full Form Validation Example -->
+        <h3>Full Form  Validation</h3>
+        <form id="fullForm">    
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Submit</button>
+        </form>
+
+<hr>
+        <!-- Real-time Feedback Example -->
+        <h3>Real time feedbak</h3>
+        <input type="text" id="realTimeInput" placeholder="Type something...">
+        <p id="realTimeOutput"></p>
+
+<hr>
+        <!-- Custom validation with setCustomValidity -->
+        <h3>Custom validation with setCustomValidity</h3>
+        <form id="customForm">
+            <input type="text" id="customInput" placeholder="Enter 'hello'" required>
+            <button type="submit">Submit</button>
+        </form>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
